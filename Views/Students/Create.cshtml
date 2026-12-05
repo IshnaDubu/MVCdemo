@@ -1,0 +1,20 @@
+@model WebApplication1.ViewModels.StudentCreateVM
+
+<h1>Add student</h1>
+<form asp-action="Create" method="post">
+    <div asp-validation-summary="All"></div>
+
+    <label asp-for="Name"></label>
+    <input asp-for="Name" />
+    <span asp-validation-for="Name"></span>
+
+    <label asp-for="Email"></label>
+    <input asp-for="Email" />
+    <span asp-validation-for="Email"></span>
+
+    <label asp-for="Course"></label>
+    <input asp-for="Course" />
+    <span asp-validation-for="Course"></span>
+
+    <button type="submit">Save</button>
+</form>

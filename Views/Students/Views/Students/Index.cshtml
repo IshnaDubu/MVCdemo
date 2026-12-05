@@ -1,0 +1,13 @@
+@model IEnumerable<WebApplication1.Models.Student>
+
+<h1>Students</h1>
+<p><a asp-action="Create">Add student</a></p>
+
+<ul>
+@foreach (var s in Model)
+{
+    <li>
+        <a asp-action="Details" asp-route-id="@s.Id">@s.Name</a> (@s.Course)
+    </li>
+}
+</ul>
